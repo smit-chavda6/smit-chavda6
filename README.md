@@ -3,6 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:6C3EDB&height=200&section=header&text=Smit%20Chavda&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://linkedin.com/in/smit-chavda6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://smitchavda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="mailto:Smitchavda6756@gmail.com"><img src="https://img.shields.io/badge/Email-6C3EDB?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/smit-chavda6"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
@@ -23,6 +24,7 @@
 ```yaml
 name:       Smit Chavda
 location:   Bhavnagar, Gujarat, India
+portfolio:  smitchavda.vercel.app
 education:  B.Tech Computer Engineering — Indus Institute of Technology ('22–'26)
 cgpa:       9.06 / 10.0
 focus:      LLM integration · full-stack development · cloud-native AI systems
@@ -33,6 +35,7 @@ exploring:  Multi-provider LLM gateways · semantic caching · vector search
 * Designing systems that integrate **OpenAI, Anthropic, Gemini & Azure AI Foundry** into real workflows
 * Full-stack: React/TypeScript on the front, FastAPI/Node on the back, Azure in the cloud
 * Currently deepening my work in **LLM observability, RAG, and vector search architectures**
+* Check out my work at **[smitchavda.vercel.app](https://smitchavda.vercel.app/)**
 * Reach me at **[Smitchavda6756@gmail.com](mailto:Smitchavda6756@gmail.com)**
 
 <br/>
