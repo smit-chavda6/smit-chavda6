@@ -1,119 +1,65 @@
-<div align="center">
+<p><img src="assets/banner.svg" width="100%" alt="Smit Chavda"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:6C3EDB&height=200&section=header&text=Smit%20Chavda&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
+I'm an AI engineer from Bhavnagar, Gujarat. I build LLM infrastructure and the apps around it: a gateway that keeps working when a provider goes down, a photo sorter that runs entirely on your own computer, and the billing app a stitching shop runs on.
 
-<a href="https://linkedin.com/in/smit-chavda6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://smitchavda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="mailto:Smitchavda6756@gmail.com"><img src="https://img.shields.io/badge/Email-6C3EDB?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/smit-chavda6"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+I finished my B.Tech in Computer Engineering in 2026 (CGPA 9.06) and spent March to August as an AI engineer intern at Dehix. I'm open to AI engineering roles.
 
-<br/><br/>
+**[Portfolio](https://smitchavda.vercel.app)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/smit-chavda6/)** &nbsp;&nbsp; **[smitchavda6756@gmail.com](mailto:smitchavda6756@gmail.com)**
 
-<b>Building LLM-powered systems · Full-Stack Engineer · Turning ideas into production code</b>
+<br>
 
-<br/><br/>
+### Tessaroute
 
-![divider](https://img.shields.io/badge/-%E2%80%A2%E2%80%A2%E2%80%A2-6C63FF?style=flat-square)
+One OpenAI-compatible API in front of OpenAI, Anthropic, Gemini and Azure. When a provider fails, the request retries, then moves to the next one, and a circuit breaker keeps traffic away until it recovers. Repeated questions come from a cache that matches on meaning as well as exact text. Every call is logged with its cost and latency.
 
-</div>
+Python, FastAPI, PostgreSQL with pgvector, Redis, React. [Site](https://tessaroute.vercel.app) and [code](https://github.com/smit-chavda6/Tessaroute).
 
-<br/>
+<a href="https://tessaroute.vercel.app"><img src="assets/tessaroute.webp" width="100%" alt="Tessaroute dashboard showing request volume, cost, success rate and latency for the last 24 hours"></a>
 
-## <img src="https://img.shields.io/badge/-›-0078D4?style=flat-square&logoColor=white" width="20"/> About
+<br>
 
-```yaml
-name:       Smit Chavda
-location:   Bhavnagar, Gujarat, India
-portfolio:  smitchavda.vercel.app
-education:  B.Tech Computer Engineering — Indus Institute of Technology ('22–'26)
-cgpa:       9.06 / 10.0
-focus:      LLM integration · full-stack development · cloud-native AI systems
-exploring:  Multi-provider LLM gateways · semantic caching · vector search
-```
+### LocalSort
 
-* Building and deploying **generative AI features** for production web applications
-* Designing systems that integrate **OpenAI, Anthropic, Gemini & Azure AI Foundry** into real workflows
-* Full-stack: React/TypeScript on the front, FastAPI/Node on the back, Azure in the cloud
-* Currently deepening my work in **LLM observability, RAG, and vector search architectures**
-* Check out my work at **[smitchavda.vercel.app](https://smitchavda.vercel.app/)**
-* Reach me at **[Smitchavda6756@gmail.com](mailto:Smitchavda6756@gmail.com)**
+A free desktop app that sorts your photos into folders without uploading any of them. The model runs on your CPU, and the app blocks its own network access while it works. You can search by describing a photo in English, Hindi or Gujarati.
 
-<br/>
+I tested it on 646 photos it hadn't been tuned on: 78% went to the right subfolder, 15% to a wrong one, and 7% it left for you to decide.
 
-## <img src="https://img.shields.io/badge/Code-0078D4?style=flat-square&logo=visualstudiocode&logoColor=white" width="28"/> Tech Stack
+Python, ONNX Runtime, SigLIP, Svelte. [Download for Windows or Linux](https://localsort.vercel.app) and [code](https://github.com/smit-chavda6/localsort).
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,js,c,cpp&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,react,fastapi,nodejs,express&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,androidstudio,git,github,docker,azure&theme=dark" />
-</p>
+<a href="https://localsort.vercel.app"><img src="assets/localsort.webp" width="100%" alt="LocalSort home screen: 209 photos sorted into 16 folders such as Nature, Animals and Art"></a>
 
-<br/>
+<br>
 
-## <img src="https://img.shields.io/badge/Projects-6C3EDB?style=flat-square&logo=github&logoColor=white" width="50"/> Featured Projects
+### GlassHome TV
 
-<table>
-<tr>
-<td width="50%" valign="top">
+An Android TV home screen without the ads. It's light enough for a 1 GB TV, and its clock can sit behind the mountains in your wallpaper. It builds on [glassOS-tv](https://github.com/jmarknavarro/glassOS-tv) by jmarknavarro; I added the depth wallpapers, a music mode with synced lyrics, and the capsule dock. [Code](https://github.com/smit-chavda6/glasshome-tv).
 
-### [InferMesh](https://github.com/smit-chavda6/infermesh)
+<a href="https://github.com/smit-chavda6/glasshome-tv"><img src="assets/glasshome.webp" width="100%" alt="GlassHome TV home screen: a large clock partly hidden by misty hills, above a dock of app icons"></a>
 
-**Multi-Provider LLM Gateway & Observability Platform**
+<br>
 
-Unifies OpenAI, Anthropic, Gemini & Azure behind one OpenAI-compatible API — cross-provider fallback, circuit breaking, two-tier (exact + pgvector semantic) caching, 248+ automated tests, 4-job CI.
+### More things I've built
 
-<sub><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>React 19</code> <code>Docker</code></sub>
+**[Uma Maheshwar](https://uma-maheshwar.vercel.app)** replaced the paper khata at a buttonhole and button job-work shop. Bills go to customers on WhatsApp as PDFs, and the owner and staff share one ledger that works offline, in Gujarati and English. React Native, SQLite, Firebase.
 
-</td>
-<td width="50%" valign="top">
+**[ContextOS](https://github.com/smit-chavda6/ContextOS-extension)** is a Chrome extension that saves the goals, decisions and code from a Claude, ChatGPT, Gemini or DeepSeek chat and carries them into your next one. [Site](https://context-os-extension.vercel.app).
 
-### [ContextOS](https://github.com/smit-chavda6/contextos)
+**[CineSphere](https://github.com/smit-chavda6/CineSphere)** recommends films with a scoring engine I wrote myself. Its group mode weighs the least happy person as heavily as the average, so one person's favourite can't win if someone else would hate it. Next.js, TypeScript. [Site](https://cinesphere-sage-one.vercel.app).
 
-**AI Context-Persistence Browser Extension**
+**[Home Decor](https://github.com/smit-chavda6/HOME-DECOUR-FURNITURE)** is a furniture shop where you can place a sofa in your room with AR, or upload a photo of the room and ask Gemini what would suit it. Next.js, MongoDB, Three.js. [Site](https://homedecorfurnitureshop.vercel.app).
 
-Bridges session state across ChatGPT, Claude, Gemini & DeepSeek via a fully client-side vector search engine — zero external database, privacy by design.
+**[JobPilot AI](https://github.com/smit-chavda6/jobpilot-ai)** drafts resumes and cover letters in which every claim points back to a fact you've confirmed. You review and submit each application yourself. FastAPI, React, PostgreSQL.
 
-<sub><code>React</code> <code>Manifest V3</code> <code>Client-side Vector Search</code></sub>
+**[ManProTech](https://manprotech.in)** is a company website with its own CMS. React, PHP, MySQL.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br>
 
-### [ManProTech](https://manprotech.in)
+### What I work with
 
-**Full-Stack Corporate Website & CMS**
+Mostly Python and TypeScript. FastAPI and Node on the server, React, Next.js and Svelte in front, PostgreSQL, Redis, MongoDB and SQLite for data. Docker, GitHub Actions and Azure to ship it. I also write Java, C and C++.
 
-15+ page React SPA with a custom PHP/MySQL backend, 17+ REST endpoints, and an SSR pre-render layer solving SEO for a client-rendered app.
+<br>
 
-<sub><code>React</code> <code>PHP</code> <code>MySQL</code> <code>Framer Motion</code></sub>
+<p><sub>The banner is modelled on a chopda, the red cloth account book that Gujarati shops keep their khata in. The rows of stitching are <a href="assets/banner.py">computed from the letters</a>.</sub></p>
 
-</td>
-<td width="50%" valign="top">
-
-### Home Decor Furniture
-
-**Full-Stack E-commerce Platform**
-
-Gemini-powered shopping assistant with intelligent product search and caching — cut API costs by 85%.
-
-<sub><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini AI</code></sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## <img src="https://img.shields.io/badge/Analytics-0078D4?style=flat-square&logo=github&logoColor=white" width="50"/> GitHub Analytics
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=smit-chavda6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=smit-chavda6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" width="49%"/>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=smit-chavda6&theme=tokyonight&hide_border=true&background=0d1117" />
-</div>
-
-<br/>
+<p><sub>The Tessaroute screenshot shows demo data. Photos in the LocalSort screenshot are from <a href="https://google.github.io/docci/">DOCCI</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</sub></p>
