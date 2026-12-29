@@ -1,65 +1,155 @@
-<p><img src="assets/banner.svg" width="100%" alt="Smit Chavda"></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" alt="Smit Chavda" width="100%"></picture></p>
 
-I'm an AI engineer from Bhavnagar, Gujarat. I build LLM infrastructure and the apps around it: a gateway that keeps working when a provider goes down, a photo sorter that runs entirely on your own computer, and the billing app a stitching shop runs on.
+**AI engineer** working on generative AI and LLM systems. Open to AI engineering roles.
 
-I finished my B.Tech in Computer Engineering in 2026 (CGPA 9.06) and spent March to August as an AI engineer intern at Dehix. I'm open to AI engineering roles.
+<p>
+<a href="https://smitchavda.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" alt="Portfolio" height="40"></picture></a>
+<a href="https://smitchavda.vercel.app/Smit_Chavda_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-resume.svg"><img src="assets/light/btn-resume.svg" alt="Résumé" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/smit-chavda6/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" alt="LinkedIn" height="40"></picture></a>
+<a href="mailto:smitchavda6756@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" alt="Email" height="40"></picture></a>
+</p>
 
-**[Portfolio](https://smitchavda.vercel.app)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/smit-chavda6/)** &nbsp;&nbsp; **[smitchavda6756@gmail.com](mailto:smitchavda6756@gmail.com)**
+## About
 
-<br>
+I build the systems that turn raw model capability into shipped product: LLM gateways, AI features and the pipelines behind them. I design and deploy generative AI features for web apps and use LLMs to automate business workflows end to end, with FastAPI and Node on the back end, React on the front, and Docker and CI/CD to ship it.
+
+I like the boring parts that make AI work: caching, routing, observability and cost.
+
+## Projects
 
 ### Tessaroute
 
-One OpenAI-compatible API in front of OpenAI, Anthropic, Gemini and Azure. When a provider fails, the request retries, then moves to the next one, and a circuit breaker keeps traffic away until it recovers. Repeated questions come from a cache that matches on meaning as well as exact text. Every call is logged with its cost and latency.
+**LLM gateway and observability**
 
-Python, FastAPI, PostgreSQL with pgvector, Redis, React. [Site](https://tessaroute.vercel.app) and [code](https://github.com/smit-chavda6/Tessaroute).
+One API that sits in front of OpenAI, Anthropic, Gemini and Azure. If a provider fails or slows down, requests retry or switch to another one automatically. Repeated questions are answered from a cache, usage is rate-limited, and a dashboard shows what every request cost and how long it took.
 
-<a href="https://tessaroute.vercel.app"><img src="assets/tessaroute.webp" width="100%" alt="Tessaroute dashboard showing request volume, cost, success rate and latency for the last 24 hours"></a>
+248+ automated tests, 4 LLM providers, 15-page dashboard.
+
+`Python` `FastAPI` `PostgreSQL` `Redis` `React`
+
+<p>
+<a href="https://smitchavda.vercel.app/work/tessaroute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-tessaroute.svg"><img src="assets/light/btn-case-tessaroute.svg" alt="Tessaroute case study" height="40"></picture></a>
+<a href="https://tessaroute.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="Tessaroute live site" height="40"></picture></a>
+<a href="https://github.com/smit-chavda6/Tessaroute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="Tessaroute on GitHub" height="40"></picture></a>
+</p>
+
+<br>
+
+### ContextOS
+
+**AI browser extension**
+
+A Chrome extension that saves the goals, decisions and code from a ChatGPT, Claude, Gemini or DeepSeek chat, so you can pick up in one tool where you left off in another. Your library and API keys are stored in your own browser, with no outside database.
+
+4 AI platforms bridged, 8+ LLM APIs, no external database.
+
+`JavaScript` `Manifest V3` `React` `Vite`
+
+<p>
+<a href="https://smitchavda.vercel.app/work/contextos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-contextos.svg"><img src="assets/light/btn-case-contextos.svg" alt="ContextOS case study" height="40"></picture></a>
+<a href="https://context-os-extension.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="ContextOS live site" height="40"></picture></a>
+<a href="https://github.com/smit-chavda6/ContextOS-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="ContextOS on GitHub" height="40"></picture></a>
+</p>
+
+<br>
+
+### CineSphere
+
+**Movie discovery and recommendations**
+
+A movie discovery site that recommends films from your own taste, using an engine I wrote myself. It covers everything from silent-era classics to upcoming releases, and can find one film that suits a whole group.
+
+13 recommendation tools, about 13k lines of TypeScript, 38 unit tests.
+
+`Next.js` `TypeScript` `Tailwind CSS` `TMDB API`
+
+<p>
+<a href="https://smitchavda.vercel.app/work/cinesphere"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-cinesphere.svg"><img src="assets/light/btn-case-cinesphere.svg" alt="CineSphere case study" height="40"></picture></a>
+<a href="https://cinesphere-sage-one.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="CineSphere live site" height="40"></picture></a>
+<a href="https://github.com/smit-chavda6/CineSphere"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="CineSphere on GitHub" height="40"></picture></a>
+</p>
 
 <br>
 
 ### LocalSort
 
-A free desktop app that sorts your photos into folders without uploading any of them. The model runs on your CPU, and the app blocks its own network access while it works. You can search by describing a photo in English, Hindi or Gujarati.
+**On-device AI, desktop app**
 
-I tested it on 646 photos it hadn't been tuned on: 78% went to the right subfolder, 15% to a wrong one, and 7% it left for you to decide.
+A free desktop app that sorts your photos into folders on your own computer. The AI runs offline, so nothing is uploaded. You can find a photo by describing it in English, Hindi or Gujarati, and it also groups trips, spots duplicates, suggests the best shot and locks private photos.
 
-Python, ONNX Runtime, SigLIP, Svelte. [Download for Windows or Linux](https://localsort.vercel.app) and [code](https://github.com/smit-chavda6/localsort).
+Runs fully offline, Windows and Linux, 220+ automated tests.
 
-<a href="https://localsort.vercel.app"><img src="assets/localsort.webp" width="100%" alt="LocalSort home screen: 209 photos sorted into 16 folders such as Nature, Animals and Art"></a>
+`Python` `ONNX Runtime` `SigLIP` `Svelte` `TypeScript` `SQLite`
 
-<br>
-
-### GlassHome TV
-
-An Android TV home screen without the ads. It's light enough for a 1 GB TV, and its clock can sit behind the mountains in your wallpaper. It builds on [glassOS-tv](https://github.com/jmarknavarro/glassOS-tv) by jmarknavarro; I added the depth wallpapers, a music mode with synced lyrics, and the capsule dock. [Code](https://github.com/smit-chavda6/glasshome-tv).
-
-<a href="https://github.com/smit-chavda6/glasshome-tv"><img src="assets/glasshome.webp" width="100%" alt="GlassHome TV home screen: a large clock partly hidden by misty hills, above a dock of app icons"></a>
+<p>
+<a href="https://smitchavda.vercel.app/work/localsort"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-localsort.svg"><img src="assets/light/btn-case-localsort.svg" alt="LocalSort case study" height="40"></picture></a>
+<a href="https://localsort.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="LocalSort live site" height="40"></picture></a>
+<a href="https://github.com/smit-chavda6/localsort"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="LocalSort on GitHub" height="40"></picture></a>
+</p>
 
 <br>
 
-### More things I've built
+### Home Decor
 
-**[Uma Maheshwar](https://uma-maheshwar.vercel.app)** replaced the paper khata at a buttonhole and button job-work shop. Bills go to customers on WhatsApp as PDFs, and the owner and staff share one ledger that works offline, in Gujarati and English. React Native, SQLite, Firebase.
+**E-commerce with AR and 3D**
 
-**[ContextOS](https://github.com/smit-chavda6/ContextOS-extension)** is a Chrome extension that saves the goals, decisions and code from a Claude, ChatGPT, Gemini or DeepSeek chat and carries them into your next one. [Site](https://context-os-extension.vercel.app).
+An online furniture store where you can view products in 3D and place them in your own room with AR. An AI assistant helps you shop and can suggest pieces from a photo of your room.
 
-**[CineSphere](https://github.com/smit-chavda6/CineSphere)** recommends films with a scoring engine I wrote myself. Its group mode weighs the least happy person as heavily as the average, so one person's favourite can't win if someone else would hate it. Next.js, TypeScript. [Site](https://cinesphere-sage-one.vercel.app).
+AR view in your room, Gemini room advisor, Razorpay payments.
 
-**[Home Decor](https://github.com/smit-chavda6/HOME-DECOUR-FURNITURE)** is a furniture shop where you can place a sofa in your room with AR, or upload a photo of the room and ask Gemini what would suit it. Next.js, MongoDB, Three.js. [Site](https://homedecorfurnitureshop.vercel.app).
+`Next.js` `TypeScript` `MongoDB` `Three.js` `Gemini API`
 
-**[JobPilot AI](https://github.com/smit-chavda6/jobpilot-ai)** drafts resumes and cover letters in which every claim points back to a fact you've confirmed. You review and submit each application yourself. FastAPI, React, PostgreSQL.
-
-**[ManProTech](https://manprotech.in)** is a company website with its own CMS. React, PHP, MySQL.
-
-<br>
-
-### What I work with
-
-Mostly Python and TypeScript. FastAPI and Node on the server, React, Next.js and Svelte in front, PostgreSQL, Redis, MongoDB and SQLite for data. Docker, GitHub Actions and Azure to ship it. I also write Java, C and C++.
+<p>
+<a href="https://smitchavda.vercel.app/work/homedecor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-homedecor.svg"><img src="assets/light/btn-case-homedecor.svg" alt="Home Decor case study" height="40"></picture></a>
+<a href="https://homedecorfurnitureshop.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="Home Decor live site" height="40"></picture></a>
+<a href="https://github.com/smit-chavda6/HOME-DECOUR-FURNITURE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="Home Decor on GitHub" height="40"></picture></a>
+</p>
 
 <br>
 
-<p><sub>The banner is modelled on a chopda, the red cloth account book that Gujarati shops keep their khata in. The rows of stitching are <a href="assets/banner.py">computed from the letters</a>.</sub></p>
+### Uma Maheshwar
 
-<p><sub>The Tessaroute screenshot shows demo data. Photos in the LocalSort screenshot are from <a href="https://google.github.io/docci/">DOCCI</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</sub></p>
+**Android app, digital khata**
+
+An Android app that replaces the paper khata for a stitching job-work shop. Bills are made in one tap and sent as PDFs straight to the customer's WhatsApp, balances update on their own, and the owner and staff share one khata across phones, even when offline.
+
+In production at v2.0.1, offline-first sync, Gujarati and English.
+
+`React Native` `Expo` `TypeScript` `SQLite` `Firebase`
+
+<p>
+<a href="https://smitchavda.vercel.app/work/umamaheshwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-case-umamaheshwar.svg"><img src="assets/light/btn-case-umamaheshwar.svg" alt="Uma Maheshwar case study" height="40"></picture></a>
+<a href="https://uma-maheshwar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-live.svg"><img src="assets/light/btn-live.svg" alt="Uma Maheshwar live site" height="40"></picture></a>
+</p>
+
+## Stack
+
+<table>
+<tr><td><b>Languages</b></td><td><code>Python</code> <code>Java</code> <code>TypeScript</code> <code>C</code> <code>C++</code></td></tr>
+<tr><td><b>Web</b></td><td><code>React</code> <code>FastAPI</code> <code>Node.js</code> <code>Express.js</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code></td></tr>
+<tr><td><b>Databases</b></td><td><code>MySQL</code> <code>MongoDB</code> <code>SQLite</code></td></tr>
+<tr><td><b>Data science</b></td><td><code>Data analysis</code> <code>Data visualization</code> <code>Machine learning</code> <code>LLM fine-tuning</code></td></tr>
+<tr><td><b>Android</b></td><td><code>Android Studio</code></td></tr>
+<tr><td><b>DevOps and cloud</b></td><td><code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Azure</code> <code>n8n</code></td></tr>
+</table>
+
+## Experience
+
+**AI Engineer Intern, Dehix** (remote)<br>
+March to August 2026
+
+- Built LLM-powered features and connected them to backend APIs and frontend interfaces with the web team.
+- Collected, cleaned and preprocessed datasets, then trained models for AI-driven product features.
+- Evaluated and tuned model outputs to improve accuracy and performance.
+
+**B.Tech Computer Engineering, Indus Institute of Technology**<br>
+2022 to 2026, CGPA 9.06 out of 10
+
+## Contact
+
+Have a role, a project or a question? My inbox is open.
+
+<p>
+<a href="mailto:smitchavda6756@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" alt="Email" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/smit-chavda6/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" alt="LinkedIn" height="40"></picture></a>
+</p>
