@@ -124,14 +124,60 @@ In production at v2.0.1, offline-first sync, Gujarati and English.
 
 ## Stack
 
-<table>
-<tr><td><b>Languages</b></td><td><code>Python</code> <code>Java</code> <code>TypeScript</code> <code>C</code> <code>C++</code></td></tr>
-<tr><td><b>Web</b></td><td><code>React</code> <code>FastAPI</code> <code>Node.js</code> <code>Express.js</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code></td></tr>
-<tr><td><b>Databases</b></td><td><code>MySQL</code> <code>MongoDB</code> <code>SQLite</code></td></tr>
-<tr><td><b>Data science</b></td><td><code>Data analysis</code> <code>Data visualization</code> <code>Machine learning</code> <code>LLM fine-tuning</code></td></tr>
-<tr><td><b>Android</b></td><td><code>Android Studio</code></td></tr>
-<tr><td><b>DevOps and cloud</b></td><td><code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Azure</code> <code>n8n</code></td></tr>
-</table>
+**Languages**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-python.svg"><img src="assets/light/stack-python.svg" alt="Python" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-java.svg"><img src="assets/light/stack-java.svg" alt="Java" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-typescript.svg"><img src="assets/light/stack-typescript.svg" alt="TypeScript" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-c.svg"><img src="assets/light/stack-c.svg" alt="C" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-cplusplus.svg"><img src="assets/light/stack-cplusplus.svg" alt="C++" height="36"></picture>
+</p>
+
+**Web**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-html5.svg"><img src="assets/light/stack-html5.svg" alt="HTML5" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-css3.svg"><img src="assets/light/stack-css3.svg" alt="CSS3" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-javascript.svg"><img src="assets/light/stack-javascript.svg" alt="JavaScript" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-react.svg"><img src="assets/light/stack-react.svg" alt="React" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-fastapi.svg"><img src="assets/light/stack-fastapi.svg" alt="FastAPI" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-nodejs.svg"><img src="assets/light/stack-nodejs.svg" alt="Node.js" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-express.svg"><img src="assets/light/stack-express.svg" alt="Express.js" height="36"></picture>
+</p>
+
+**Databases**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-mysql.svg"><img src="assets/light/stack-mysql.svg" alt="MySQL" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-mongodb.svg"><img src="assets/light/stack-mongodb.svg" alt="MongoDB" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-sqlite.svg"><img src="assets/light/stack-sqlite.svg" alt="SQLite" height="36"></picture>
+</p>
+
+**Data science**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-data-analysis.svg"><img src="assets/light/stack-data-analysis.svg" alt="Data Analysis" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-data-viz.svg"><img src="assets/light/stack-data-viz.svg" alt="Data Visualization" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-ml.svg"><img src="assets/light/stack-ml.svg" alt="Machine Learning" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-fine-tuning.svg"><img src="assets/light/stack-fine-tuning.svg" alt="LLM Fine-tuning" height="36"></picture>
+</p>
+
+**Android**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-androidstudio.svg"><img src="assets/light/stack-androidstudio.svg" alt="Android Studio" height="36"></picture>
+</p>
+
+**DevOps and cloud**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-git.svg"><img src="assets/light/stack-git.svg" alt="Git" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-github.svg"><img src="assets/light/stack-github.svg" alt="GitHub" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-docker.svg"><img src="assets/light/stack-docker.svg" alt="Docker" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-azure.svg"><img src="assets/light/stack-azure.svg" alt="Azure" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack-workflow.svg"><img src="assets/light/stack-workflow.svg" alt="n8n" height="36"></picture>
+</p>
 
 ## Experience
 
